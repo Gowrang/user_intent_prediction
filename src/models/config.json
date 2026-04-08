@@ -1,0 +1,21 @@
+{
+  "threshold": 0.5,
+  "max_features": 10000,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "labels": [
+    "account",
+    "api",
+    "billing",
+    "cancel",
+    "login",
+    "password",
+    "refund",
+    "shipping",
+    "technical",
+    "upgrade"
+  ],
+  "model_type": "sklearn"
+}

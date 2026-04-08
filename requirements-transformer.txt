@@ -1,0 +1,16 @@
+# ============================================================
+# Additional requirements for transformer model (optional)
+# ============================================================
+
+# Include base requirements
+-r requirements.txt
+
+# Transformers
+torch>=2.1.0
+transformers>=4.36.0
+tokenizers>=0.15.0
+accelerate>=0.25.0
+
+# For GPU support (uncomment as needed)
+# --extra-index-url https://download.pytorch.org/whl/cu118
+# torch>=2.1.0+cu118
